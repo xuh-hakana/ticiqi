@@ -1,0 +1,10 @@
+.DS_Store
+*.bak*
+.ticiqi/
+.workbuddy/
+node_modules/
+*.log
+*.jsonl
+*.sqlite*
+*.db
+需求/遗留问题/
